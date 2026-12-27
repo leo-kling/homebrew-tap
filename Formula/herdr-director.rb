@@ -1,8 +1,8 @@
 class HerdrDirector < Formula
   desc "Team of coding agents in Herdr, led by the one you talk to"
   homepage "https://leok.dev/director/docs/"
-  url "https://github.com/leo-kling/herdr-director/releases/download/v0.1.84/herdr-director-0.1.84.tar.gz"
-  sha256 "850958ca4831ccf51bdf83bb7ccbbb94b82683d161af214fbab834349239b8c5"
+  url "https://github.com/leo-kling/herdr-director/releases/download/v0.1.85/herdr-director-0.1.85.tar.gz"
+  sha256 "2d00d93c9501caf7944c95c8cac119075b10902137a4bc97c8975a9299477419"
   license "MIT"
 
   # On macOS, Python and Git come with Apple's Command Line Tools, which Homebrew needs too.
